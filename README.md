@@ -1,34 +1,44 @@
-# Password Guessing Project
 
-## About
-This is a beginner-level Python project that demonstrates random character generation and string comparison using Python.
+# Password Crack Simulator
+
+## Project Overview
+A beginner-level Python project that demonstrates random password guessing using loops, lists, and random number generation.
 
 ## Technologies Used
 - Python
-- Random module
-- While loop
-- For loop
-- Conditional statements
-- String operations
+- Random Module
+- While Loop
+- For Loop
+- Lists
+- User Input
+
+## How It Works
+1. User enters a password.
+2. The program generates random uppercase letters.
+3. It compares the generated string with the entered password.
+4. The process repeats until a match is found.
+5. Displays "Password matched!"
 
 ## How to Run
 
-1. Clone or download this repository.
-2. Create a virtual environment.
-3. Run the following command:
+Clone the repository:
 
-```bash
-python password_guess.py
-```
+git clone YOUR_REPOSITORY_URL
 
-4. Enter a single uppercase character to test the demonstration.
+Navigate into the project:
 
-## Learning Objectives
-- Understand Python loops.
-- Work with strings and lists.
-- Generate random characters.
-- Understand conditional statements.
-- Practise basic Python programming logic.
+cd PASSWORD_CRACK_SIMULATOR
 
-## Note
-This is an educational demonstration, not a real password recovery or security tool.
+Run:
+
+python password_crack.py
+
+## Concepts Practiced
+- Python loops
+- Conditional statements
+- Random number generation
+- String manipulation
+- Lists and indexing
+
+## Learning Purpose
+This project is created for Python programming practice and educational demonstration only.
